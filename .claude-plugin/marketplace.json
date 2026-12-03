@@ -3,7 +3,7 @@
   "owner": { "name": "niraj" },
   "plugins": [
     {
-      "name": "stack-forge",
+      "name": "build-stack-right",
       "source": "./",
       "description": "Check every coding project against 13 production layers, from frontend to availability and recovery."
     }

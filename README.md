@@ -2,7 +2,7 @@
 
 Build software right, from architecture to production.
 
-**stack-forge** is an Agent Skill for Claude (chat and Claude Code). Whenever you build, plan or review an app, website or any coding project, it makes the agent consider all 13 production layers, not just "frontend + backend":
+**BuildStackRight** (`build-stack-right`) is an Agent Skill for Claude (chat and Claude Code). Whenever you build, plan or review an app, website or any coding project, it makes the agent consider all 13 production layers, not just "frontend + backend":
 
 1. Frontend
 2. APIs & backend logic
@@ -26,12 +26,12 @@ The order is flexible. Each layer gets a decision or "not needed because ...", a
 
 ```
 /plugin marketplace add banabhai/buildright-skill
-/plugin install stack-forge@buildright
+/plugin install build-stack-right@buildright
 ```
 
-**Claude Code (skill file only):** copy `skills/stack-forge/` to `~/.claude/skills/stack-forge/`.
+**Claude Code (skill file only):** copy `skills/build-stack-right/` to `~/.claude/skills/build-stack-right/`.
 
-**Claude.ai (chat):** download `skills/stack-forge/`, zip the folder, then upload it under Settings → Capabilities → Skills.
+**Claude.ai (chat):** download `skills/build-stack-right/`, zip the folder, then upload it under Settings → Capabilities → Skills.
 
 **Other agents (Codex, Cursor, etc.):**
 

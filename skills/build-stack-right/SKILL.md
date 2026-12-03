@@ -1,9 +1,9 @@
 ---
-name: stack-forge
+name: build-stack-right
 description: Use whenever building, planning or reviewing ANY app, website, tool or coding project: walk all 13 production layers (frontend to availability and recovery) so nothing beyond frontend/backend is forgotten.
 ---
 
-# Stack Forge
+# BuildStackRight
 
 A real product is not just "frontend + backend". Every coding project gets checked against all 13 layers below. Order is flexible: work them in whatever sequence fits the project, but never finish without having considered each one.
 
