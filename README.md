@@ -2,7 +2,7 @@
 
 Build software right, from architecture to production.
 
-**BuildStackRight** (`build-stack-right`) is an Agent Skill for Claude (chat and Claude Code). Whenever you build, plan or review an app, website or any coding project, it makes the agent consider all 13 production layers, not just "frontend + backend":
+**BuildStackRight** (`build-stack-right`) is an Agent Skill for Claude (chat and Claude Code). Whenever you build, plan or review an app, website or any coding project, it makes the agent consider all 14 production layers, not just "frontend + backend":
 
 1. Frontend
 2. APIs & backend logic
@@ -17,6 +17,7 @@ Build software right, from architecture to production.
 11. Load balancing & scaling
 12. Error tracking & logs
 13. Availability & recovery
+14. Lean & efficient (fewest tokens and usage, least memory and energy)
 
 The order is flexible. Each layer gets a decision or "not needed because ...", and any layer still open is reported as a risk before the work is called done.
 

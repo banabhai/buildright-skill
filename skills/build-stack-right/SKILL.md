@@ -1,13 +1,13 @@
 ---
 name: build-stack-right
-description: Use whenever building, planning or reviewing ANY app, website, tool or coding project: walk all 13 production layers (frontend to availability and recovery) so nothing beyond frontend/backend is forgotten.
+description: Use whenever building, planning or reviewing ANY app, website, tool or coding project: walk all 14 production layers (frontend to availability, recovery and lean efficiency) so nothing beyond frontend/backend is forgotten.
 ---
 
 # BuildStackRight
 
-A real product is not just "frontend + backend". Every coding project gets checked against all 13 layers below. Order is flexible: work them in whatever sequence fits the project, but never finish without having considered each one.
+A real product is not just "frontend + backend". Every coding project gets checked against all 14 layers below. Order is flexible: work them in whatever sequence fits the project, but never finish without having considered each one.
 
-## The 13 layers
+## The 14 layers
 
 | # | Layer | Decide / check |
 |---|---|---|
@@ -24,11 +24,12 @@ A real product is not just "frontend + backend". Every coding project gets check
 | 11 | Load balancing & scaling | What breaks at 10x users; managed platforms usually cover this |
 | 12 | Error tracking & logs | Sentry or similar, readable logs, alerts |
 | 13 | Availability & recovery | Backups tested, rollback plan, uptime monitor, what happens if a service is down |
+| 14 | Lean & efficient | Fewest tokens and usage limits while building; small code, light pages, little memory, CPU and energy at runtime; reuse before building |
 
 ## How to apply
 
 1. At the start, size the project. A single static page needs only a short answer for most layers ("not needed: no user data"). A real app with users, data or payments needs every layer filled in.
-2. In the plan (or in blueprint-forge's docs), add a "13 layers" table: each layer -> decision, or "not needed because ...". Never leave one blank.
+2. In the plan (or in blueprint-forge's docs), add a "14 layers" table: each layer -> decision, or "not needed because ...". Never leave one blank.
 3. Build in any order. Before saying the project is done, re-check the table and report any layer still open as a risk.
 4. Prefer free, open-source and already-connected tools (Supabase, Vercel, Sentry, GitHub). Ask before anything that costs money.
 

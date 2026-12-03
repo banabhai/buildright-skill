@@ -1,7 +1,7 @@
 {
   "name": "build-stack-right",
-  "version": "1.0.0",
-  "description": "Check every app, website or coding project against 13 production layers, from frontend to availability and recovery.",
+  "version": "1.1.0",
+  "description": "Check every app, website or coding project against 14 production layers, from frontend to availability, recovery and lean efficiency.",
   "author": { "name": "niraj", "url": "https://github.com/banabhai" },
   "homepage": "https://github.com/banabhai/buildright-skill",
   "repository": "https://github.com/banabhai/buildright-skill",
