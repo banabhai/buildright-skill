@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "build-stack-right",
+  "version": "1.0.0",
+  "description": "Build software right: check every app, website or coding project against 13 production layers, from frontend to availability and recovery.",
+  "author": { "name": "niraj", "url": "https://github.com/banabhai" },
+  "homepage": "https://github.com/banabhai/buildright-skill",
+  "repository": "https://github.com/banabhai/buildright-skill",
+  "license": "MIT",
+  "keywords": ["software-architecture", "full-stack", "production", "checklist", "agent-skills"]
+}

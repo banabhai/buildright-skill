@@ -22,22 +22,35 @@ The order is flexible. Each layer gets a decision or "not needed because ...", a
 
 ## Install
 
-**Claude Code (plugin):**
+Works on Claude (chat and Claude Code), ChatGPT (chat and Codex), and any agent that supports the open Agent Skills standard (Cursor, Gemini CLI, GitHub Copilot and more).
 
+**Ready-made zip:** [`dist/build-stack-right.zip`](dist/build-stack-right.zip) (one folder with `SKILL.md`).
+
+### Claude.ai (chat)
+Download the zip, then Settings → Capabilities → Skills → Upload.
+
+### Claude Code (plugin)
 ```
 /plugin marketplace add banabhai/buildright-skill
 /plugin install build-stack-right@buildright
 ```
 
-**Claude Code (skill file only):** copy `skills/build-stack-right/` to `~/.claude/skills/build-stack-right/`.
+### ChatGPT (chat)
+Download the zip, then Skills → Create → Upload from your computer.
 
-**Claude.ai (chat):** download `skills/build-stack-right/`, zip the folder, then upload it under Settings → Capabilities → Skills.
+### Codex / ChatGPT desktop (plugin)
+```
+codex plugin marketplace add banabhai/buildright-skill
+```
+Then install **BuildStackRight** from the plugin directory (or `codex plugin add build-stack-right@buildright`).
 
-**Other agents (Codex, Cursor, etc.):**
-
+### Other agents (Cursor, Gemini CLI, Copilot, ...)
 ```
 npx skills add banabhai/buildright-skill
 ```
+
+### Manual
+Copy `skills/build-stack-right/` into your agent's skills folder, e.g. `~/.claude/skills/` or `~/.codex/skills/`.
 
 ## License
 
