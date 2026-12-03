@@ -1,0 +1,11 @@
+{
+  "name": "buildright",
+  "owner": { "name": "niraj" },
+  "plugins": [
+    {
+      "name": "stack-forge",
+      "source": "./",
+      "description": "Check every coding project against 13 production layers, from frontend to availability and recovery."
+    }
+  ]
+}

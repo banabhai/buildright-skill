@@ -1,0 +1,7 @@
+{
+  "name": "stack-forge",
+  "version": "1.0.0",
+  "description": "Build software right: check every app, website or coding project against 13 production layers, from frontend to availability and recovery.",
+  "author": { "name": "niraj" },
+  "license": "MIT"
+}
