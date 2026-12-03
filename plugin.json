@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "build-stack-right",
   "version": "1.2.0",
-  "description": "BuildRight suite: 4 auto-use skills. build-stack-right (14 production layers), brainforge (Claude mastery, project development, research), studio-stack (product, UX/UI, graphic, motion design), iron-moat (secure development, personal cyber-safety).",
+  "description": "Four auto-activating skills for Claude and ChatGPT: 14-layer production check (build-stack-right), Claude mastery, project and research steps (brainforge), product, UX/UI, graphic and motion design (studio-stack), and security against hackers (iron-moat). Every stack ends lean.",
   "author": {
     "name": "niraj",
     "url": "https://github.com/banabhai"

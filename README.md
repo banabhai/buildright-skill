@@ -1,8 +1,14 @@
 # buildright-skill
 
-Build software right, from architecture to production.
+**Build software right, from first idea to secure, lean production.**
 
-**BuildStackRight** (`build-stack-right`) is an Agent Skill for Claude (chat and Claude Code). Whenever you build, plan or review an app, website or any coding project, it makes the agent consider all 14 production layers, not just "frontend + backend":
+Four auto-activating Agent Skills that give Claude and ChatGPT a senior team's checklists. Ask for an app, a research report, a logo, a reel or a security check: the matching skill switches on by itself, walks every step, and reports anything still open as a risk. No step is skipped, and every stack ends with **Lean & efficient**: fewest tokens and usage, least memory and energy.
+
+Works in Claude (chat and Claude Code), ChatGPT (chat, Codex and desktop), Cursor, Gemini CLI, GitHub Copilot and any agent that supports the open Agent Skills standard. MIT licensed.
+
+## BuildStackRight: 14 production layers
+
+Most projects stop at "frontend + backend". **BuildStackRight** (`build-stack-right`) makes the agent consider all 14 layers whenever it builds, plans or reviews an app, website or any code:
 
 1. Frontend
 2. APIs & backend logic
@@ -19,9 +25,9 @@ Build software right, from architecture to production.
 13. Availability & recovery
 14. Lean & efficient (fewest tokens and usage, least memory and energy)
 
-The order is flexible. Each layer gets a decision or "not needed because ...", and any layer still open is reported as a risk before the work is called done.
+The order is flexible. Each layer gets a decision or "not needed because ...".
 
-## More skills in this plugin
+## All four skills
 
 All four skills switch on automatically when a request matches. Installing the plugin installs all of them.
 
