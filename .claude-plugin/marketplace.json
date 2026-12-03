@@ -5,7 +5,7 @@
     {
       "name": "build-stack-right",
       "source": "./",
-      "description": "Check every coding project against 13 production layers, from frontend to availability and recovery."
+      "description": "Check every coding project against 14 production layers, from frontend to availability, recovery and lean efficiency."
     }
   ]
 }
