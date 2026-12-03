@@ -1,9 +1,13 @@
 ---
 name: build-stack-right
-description: Use whenever building, planning or reviewing ANY app, website, tool or coding project: walk all 14 production layers (frontend to availability, recovery and lean efficiency) so nothing beyond frontend/backend is forgotten.
+description: Auto-use, without being asked, whenever building, planning or reviewing ANY app, website, tool or coding project: walk all 14 production layers (frontend to availability, recovery and lean efficiency) so nothing beyond frontend/backend is forgotten.
 ---
 
 # BuildStackRight
+
+## Auto-use
+
+Apply this skill on your own whenever the request involves building, planning, fixing or reviewing an app, website, tool or any code. The user does not need to name it, and you do not ask permission. Say in one short line that you are following the 14 layers, then work through them quietly.
 
 A real product is not just "frontend + backend". Every coding project gets checked against all 14 layers below. Order is flexible: work them in whatever sequence fits the project, but never finish without having considered each one.
 
