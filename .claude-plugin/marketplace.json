@@ -1,13 +1,11 @@
 {
   "name": "buildright",
-  "owner": {
-    "name": "niraj"
-  },
+  "owner": { "name": "niraj" },
   "plugins": [
     {
       "name": "build-stack-right",
       "source": "./",
-      "description": "BuildRight suite: 4 auto-use skills. build-stack-right (14 production layers), brainforge (Claude mastery, project development, research), studio-stack (product, UX/UI, graphic, motion design), iron-moat (secure development, personal cyber-safety)."
+      "description": "Check every coding project against 14 production layers, from frontend to availability, recovery and lean efficiency."
     }
   ]
 }

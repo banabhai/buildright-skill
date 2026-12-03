@@ -21,32 +21,11 @@ Build software right, from architecture to production.
 
 The order is flexible. Each layer gets a decision or "not needed because ...", and any layer still open is reported as a risk before the work is called done.
 
-## More skills in this plugin
-
-All four skills switch on automatically when a request matches. Installing the plugin installs all of them.
-
-| Skill | Use it for | Steps |
-|---|---|---|
-| `build-stack-right` | Any app, website or coding project | 14 production layers |
-| `brainforge` | How Claude works, project development, research | 13 / 14 / 12 |
-| `studio-stack` | Product, UX/UI, graphic and motion design | 14 / 14 / 13 / 14 |
-| `iron-moat` | Secure development, staying safe from hackers | 16 / 12 |
-
-Each stack ends with **Lean & efficient**: fewest tokens and usage, least memory and energy.
-
-Single-skill zips for upload to Claude.ai or ChatGPT are in [`dist/`](dist/). Step images are in [`assets/`](assets/).
-
-<p>
-<img src="assets/01-claude-mastery.png" width="30%"> <img src="assets/02-project-development.png" width="30%"> <img src="assets/03-research.png" width="30%">
-<img src="assets/04-product-design.png" width="30%"> <img src="assets/05-ux-ui-design.png" width="30%"> <img src="assets/06-graphic-design.png" width="30%">
-<img src="assets/07-motion-graphics.png" width="30%"> <img src="assets/08-secure-development.png" width="30%"> <img src="assets/09-personal-cyber-safety.png" width="30%">
-</p>
-
 ## Install
 
 Works on Claude (chat and Claude Code), ChatGPT (chat and Codex), and any agent that supports the open Agent Skills standard (Cursor, Gemini CLI, GitHub Copilot and more).
 
-**Ready-made zips:** one per skill in [`dist/`](dist/) (each is one folder with `SKILL.md`).
+**Ready-made zip:** [`dist/build-stack-right.zip`](dist/build-stack-right.zip) (one folder with `SKILL.md`).
 
 ### Claude.ai (chat)
 Download the zip, then Settings → Capabilities → Skills → Upload.
@@ -72,7 +51,7 @@ npx skills add banabhai/buildright-skill
 ```
 
 ### Manual
-Copy any folder from `skills/` into your agent's skills folder, e.g. `~/.claude/skills/` or `~/.codex/skills/`.
+Copy `skills/build-stack-right/` into your agent's skills folder, e.g. `~/.claude/skills/` or `~/.codex/skills/`.
 
 ## License
 
