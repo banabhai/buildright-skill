@@ -1,7 +1,9 @@
 {
   "name": "build-stack-right",
-  "version": "1.1.0",
-  "description": "Build software right: check every app, website or coding project against 14 production layers, from frontend to availability, recovery and lean efficiency.",
-  "author": { "name": "niraj" },
+  "version": "1.2.0",
+  "description": "BuildRight suite: 4 auto-use skills. build-stack-right (14 production layers), brainforge (Claude mastery, project development, research), studio-stack (product, UX/UI, graphic, motion design), iron-moat (secure development, personal cyber-safety).",
+  "author": {
+    "name": "niraj"
+  },
   "license": "MIT"
 }

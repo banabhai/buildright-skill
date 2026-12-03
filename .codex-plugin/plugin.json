@@ -1,15 +1,18 @@
 {
   "name": "build-stack-right",
-  "version": "1.1.0",
-  "description": "Check every app, website or coding project against 14 production layers, from frontend to availability, recovery and lean efficiency.",
-  "author": { "name": "niraj", "url": "https://github.com/banabhai" },
+  "version": "1.2.0",
+  "description": "BuildRight suite: 4 auto-use skills. build-stack-right (14 production layers), brainforge (Claude mastery, project development, research), studio-stack (product, UX/UI, graphic, motion design), iron-moat (secure development, personal cyber-safety).",
+  "author": {
+    "name": "niraj",
+    "url": "https://github.com/banabhai"
+  },
   "homepage": "https://github.com/banabhai/buildright-skill",
   "repository": "https://github.com/banabhai/buildright-skill",
   "license": "MIT",
   "skills": "./skills/",
   "interface": {
     "displayName": "BuildStackRight",
-    "shortDescription": "14-layer production checklist for every coding project",
+    "shortDescription": "14-layer build check plus design, research and security stacks",
     "developerName": "niraj",
     "category": "Coding"
   }
