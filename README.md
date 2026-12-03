@@ -1,5 +1,18 @@
 # buildright-skill
 
+<p align="center"><img src="assets/cover.png" alt="BuildRight: build it right, every layer" width="100%"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/license-MIT-green" alt="MIT">
+<img src="https://img.shields.io/badge/Claude-chat%20%7C%20Code-D97757" alt="Claude">
+<img src="https://img.shields.io/badge/ChatGPT-chat%20%7C%20Codex-10A37F" alt="ChatGPT">
+<img src="https://img.shields.io/badge/Agent%20Skills-standard-blue" alt="Agent Skills">
+<img src="https://img.shields.io/github/stars/banabhai/buildright-skill?style=social" alt="Stars">
+</p>
+
+<p align="center"><b>Install in one line</b> (Cursor, Gemini CLI, Copilot, Codex, Claude Code):<br>
+<code>npx skills add banabhai/buildright-skill</code></p>
+
 **Build software right, from first idea to secure, lean production.**
 
 Four auto-activating Agent Skills that give Claude and ChatGPT a senior team's checklists. Ask for an app, a research report, a logo, a reel or a security check: the matching skill switches on by itself, walks every step, and reports anything still open as a risk. No step is skipped, and every stack ends with **Lean & efficient**: fewest tokens and usage, least memory and energy.
@@ -79,6 +92,10 @@ npx skills add banabhai/buildright-skill
 
 ### Manual
 Copy any folder from `skills/` into your agent's skills folder, e.g. `~/.claude/skills/` or `~/.codex/skills/`.
+
+## Support
+
+If these skills help you, please ⭐ the repo so others can find it. Issues and ideas for new stacks are welcome.
 
 ## License
 
